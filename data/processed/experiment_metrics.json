@@ -1,0 +1,38 @@
+{
+  "Overall_2024_2026": {
+    "Baseline_Price_Only": {
+      "RMSE": 0.02366,
+      "MAE": 0.01763,
+      "Directional_Acc_%": 49.43,
+      "Spearman_IC": 0.0049,
+      "Preview_Sharpe": 0.58,
+      "Preview_CumRet_%": 30.93
+    },
+    "Hybrid_Price_Macro_BilingualNLP": {
+      "RMSE": 0.02496,
+      "MAE": 0.01894,
+      "Directional_Acc_%": 49.32,
+      "Spearman_IC": 0.0254,
+      "Preview_Sharpe": 1.09,
+      "Preview_CumRet_%": 65.36
+    }
+  },
+  "News_Dense_Regime_2026": {
+    "Baseline_Price_Only": {
+      "RMSE": 0.02524,
+      "MAE": 0.01884,
+      "Directional_Acc_%": 48.45,
+      "Spearman_IC": -0.0002,
+      "Preview_Sharpe": -0.38,
+      "Preview_CumRet_%": -4.25
+    },
+    "Hybrid_Price_Macro_BilingualNLP": {
+      "RMSE": 0.02675,
+      "MAE": 0.02066,
+      "Directional_Acc_%": 49.65,
+      "Spearman_IC": 0.0469,
+      "Preview_Sharpe": 1.36,
+      "Preview_CumRet_%": 24.26
+    }
+  }
+}
